@@ -1,0 +1,6 @@
+venv/
+backend/api/__pycache__/
+backend/src/__pycache__/
+backend/.env
+backend/src/wav2vec2_local/
+agentic_rag/
